@@ -4,6 +4,9 @@ All notable changes to this repository. Versions follow [Semantic Versioning](ht
 
 ## [Unreleased]
 
+- `feat(cli)`: `--pretty` prints the JSON or SARIF output indented by two spaces
+  for reading. The default stays compact on one line, and both parse to the same
+  value (#189).
 - Code of conduct and changelog.
 - README and CONTRIBUTING: removed dead community links.
 - `feat(scan)`: composite GitHub Action in `action/`. It downloads the named
